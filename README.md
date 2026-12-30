@@ -1,4 +1,4 @@
-[README (2).md](https://github.com/user-attachments/files/37006976/README.2.md)
+[README (2).md](https://github.com/user-atfiles/37006976/README.2.md)tachments/
 # 🔮 Hunch
 
 An Akinator-style guessing game for *Percy Jackson & the Olympians*. Think of a character, answer a few questions, and Hunch works out who it is. If it gets it wrong, you can tell it the answer and it learns.
